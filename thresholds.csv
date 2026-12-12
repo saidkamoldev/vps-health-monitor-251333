@@ -1,0 +1,5 @@
+metric,limit
+cpu_percent,80
+ram_percent,85
+disk_percent,90
+ping_ms,200
