@@ -14,3 +14,8 @@ def plan_load(weights, plan):
 def split_load(total, workers):
     share, rest = divmod(total, workers)
     return [share + 1 if i < rest else share for i in range(workers)]
+
+
+def format_worker(number, load):
+    """Строка отчёта для одного воркера."""
+    return f"Воркер {number}: {load} ед."
