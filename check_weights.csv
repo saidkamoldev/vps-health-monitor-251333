@@ -1,0 +1,5 @@
+check,weight
+ping,1
+http,4
+tcp_port,2
+disk,5
