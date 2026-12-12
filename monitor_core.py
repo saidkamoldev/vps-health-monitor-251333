@@ -14,3 +14,8 @@ def plan_load(weights, plan):
 def split_load(total, workers):
     share, rest = divmod(total, workers)
     return [share + 1 if i < rest else share for i in range(workers)]
+
+
+def round_load(load):
+    """Округляет нагрузку воркера вверх до 5 единиц."""
+    return (load + 4) // 5 * 5
