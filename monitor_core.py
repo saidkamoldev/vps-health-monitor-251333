@@ -18,7 +18,7 @@ def split_load(total, workers):
 
 def format_worker(number, load):
     """Строка отчёта для одного воркера."""
-    return f"Воркер {number}: {load} ед."
+    return f"Воркер {number}: {load} усл. ед."
 
 def round_load(load):
     """Округляет нагрузку воркера вверх до 5 единиц."""

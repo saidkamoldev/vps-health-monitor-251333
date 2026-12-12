@@ -1,5 +1,5 @@
 """Оповещения администратора в Telegram."""
-TELEGRAM_RETRIES = 3
+TELEGRAM_RETRIES = 3  # повторы отправки при ошибке
 
 
 def alert_text(server, metric, value, limit):
