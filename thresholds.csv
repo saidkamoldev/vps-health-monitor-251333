@@ -1,5 +1,6 @@
 metric,limit
 cpu_percent,85
+cpu_percent_backup_window,95
 ram_percent,85
 disk_percent,90
 ping_ms,200
